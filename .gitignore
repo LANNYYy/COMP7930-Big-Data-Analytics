@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary / scratch files
+~$*
+*.tmp
+organize.ps1
+misc-*.pdf
+
+# PySpark output directories
+output_q2a/
+output_q2b/
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
